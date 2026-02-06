@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>Sound Gallery | My Personal Music</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;600&display=swap" rel="stylesheet">
+  
+  <style>
+    /* 全体設定 */
+    body {
+      margin: 0;
+      font-family: "Noto Sans JP", sans-serif;
+      background: #f8f9fa;
+      color: #333;
+      text-align: center;
+    }
+
+    header {
+      padding: 80px 20px;
+      background: #fff;
+      border-bottom: 1px solid #eee;
+    }
+
+    h1 { font-weight: 600; letter-spacing: 0.1em; margin-bottom: 10px; }
+    .subtitle { color: #888; font-weight: 300; }
+
+    /* 楽曲リストのエリア */
+    .container {
+      max-width: 800px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+
+    /* 楽曲カードの装飾 */
+    .music-card {
+      background: #fff;
+      border-radius: 15px;
+      padding: 40px;
+      margin-bottom: 40px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+      transition: transform 0.3s;
+    }
+
+    .music-card:hover { transform: translateY(-5px); }
+
+    .track-info h2 { margin-top: 0; font-size: 24px; }
+    .description { font-size: 14px; color: #666; margin-bottom: 25px; }
+
+    /* 視聴プレイヤー */
+    audio {
+      width: 100%;
+      margin-bottom: 25px;
+      outline: none;
+    }
+
+    /* 購入ボタン（ロイネのENTRYボタンの技術を応用） */
+    .buy-btn {
+      display: inline-block;
+      background: #222;
+      color: #fff;
+      text-decoration: none;
+      padding: 12px 35px;
+      border-radius: 30px;
+      font-weight: 600;
+      font-size: 14px;
+      transition: background 0.3s;
+    }
+
+    .buy-btn:hover { background: #555; }
+
+    footer { padding: 40px; font-size: 12px; color: #bbb; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>SOUND GALLERY</h1>
+  <p class="subtitle">Original Music Collection</p>
+</header>
+
+<div class="container">
+  
+  <div class="music-card">
+    <div class="track-info">
+      <h2>01. Morning Mist</h2>
+      <p class="description">静かな朝をイメージしたアンビエントな1曲です。</p>
+    </div>
+    
+    <audio controls src="sample-track.mp3">
+      お使いのブラウザは再生に対応していません。
+    </audio>
+    
+    <br>
+    <a href="#" class="buy-btn">BUY THIS TRACK (¥200)</a>
+  </div>
+
+  <div class="music-card">
+    <div class="track-info">
+      <h2>02. Urban Night</h2>
+      <p class="description">都会の夜を疾走するようなダンスビート。</p>
+    </div>
+    <audio controls src="urban.mp3"></audio>
+    <br>
+    <a href="#" class="buy-btn">BUY THIS TRACK (¥200)</a>
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2026 Your Name / Music Lab.</p>
+</footer>
+
+</body>
+</html>
